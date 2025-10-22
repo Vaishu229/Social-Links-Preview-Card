@@ -28,7 +28,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Solution URL](https://github.com/Vaishu229/Social-Links-Preview-Card.git)
-- Live Site URL: [Live site URL](https://vaishu229.github.io/Social-Links-Preview-Card.com)
+- Live Site URL: [Live site URL](https://vaishu229.github.io/Social-Links-Preview-Card/)
 
 ## My process
 
